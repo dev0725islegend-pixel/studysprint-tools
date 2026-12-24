@@ -1,5 +1,9 @@
 # StudySprint — Smart Study Planner
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/21d14367-1329-4827-bc10-2e8e7214fa80/deploy-status)](https://app.netlify.com/projects/studysprint-iaib-2026/deploys)
+
+**Live site:** https://studysprint-iaib-2026.netlify.app/ · **Source:** https://github.com/dev0725islegend-pixel/studysprint-tools
+
 A local-first, competition-grade study session tracker built for **IAIB 2026 (StudySprint)**. StudySprint helps students log study sessions, understand where they spend their time, stay accountable to a weekly target, and receive honest, data-driven revision reminders — entirely in the browser, with no account or backend.
 
 ---
